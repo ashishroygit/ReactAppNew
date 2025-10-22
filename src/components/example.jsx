@@ -14,19 +14,19 @@ function Example() {
       <section title="example" id="Example">
         <menu>
           <TabButton
-            isSelected={selectedButton === "components"}
+            isSelected={isCurrentValue === "components"}
             onClick={() => handleClick("components")}
           />
           <TabButton
-            isSelected={selectedButton === "props"}
+            isSelected={isCurrentValue === "props"}
             onClick={() => handleClick("props")}
           />
           <TabButton
-            isSelected={selectedButton === "state"}
+            isSelected={isCurrentValue === "state"}
             onClick={() => handleClick("state")}
           />
           <TabButton
-            isSelected={selectedButton === "jsx"}
+            isSelected={isCurrentValue === "jsx"}
             onClick={() => handleClick("jsx")}
           />
         </menu>
