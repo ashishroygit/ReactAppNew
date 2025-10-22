@@ -2,7 +2,7 @@ function CoreConcepts({ title, image, description }) {
   return (
     <li>
       <img src={image} alt={title} />
-      <h2>{title}</h2>
+      <h3>{title}</h3>
       <p>{description}</p>
     </li>
   );
