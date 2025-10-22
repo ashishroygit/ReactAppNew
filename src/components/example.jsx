@@ -34,11 +34,11 @@ function Example() {
         {isCurrentValue && 
         <section id='examples'>
           <li>
-            <h3>{EXAMPLES[selectedButton].title}</h3>
-            <p>{EXAMPLES[selectedButton].description}</p>
+            <h3>{EXAMPLES[isCurrentValue].title}</h3>
+            <p>{EXAMPLES[isCurrentValue].description}</p>
             <pre>
               <code>
-                {EXAMPLES[selectedButton].code}
+                {EXAMPLES[isCurrentValue].code}
               </code>
             </pre>
           </li>
