@@ -11,7 +11,7 @@ function Example() {
 
   return (
     <div>
-      <section title="example" id="Example">
+      <section title="Example" id="example">
         <menu>
           <TabButton
             isSelected={isCurrentValue === "components"}
