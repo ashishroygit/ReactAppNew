@@ -11,34 +11,34 @@ function Example() {
 
   return (
     <div>
-      <section title="Example" id="example">
-        <menu>
+      <section title="example" id="Example">
+        <ul>
           <TabButton
             isSelected={isCurrentValue === "components"}
             onClick={() => handleClick("components")}
-          />
+          >Components</TabButton>
           <TabButton
             isSelected={isCurrentValue === "props"}
             onClick={() => handleClick("props")}
-          />
+          >Props</TabButton>
           <TabButton
             isSelected={isCurrentValue === "state"}
             onClick={() => handleClick("state")}
-          />
+          >State</TabButton>
           <TabButton
             isSelected={isCurrentValue === "jsx"}
             onClick={() => handleClick("jsx")}
-          />
-        </menu>
+          >JSX</TabButton>
+        </ul>
         {!isCurrentValue && <p>Please Select A Button</p>}
         {isCurrentValue && 
         <section id='examples'>
           <li>
-            <h3>{EXAMPLES[isCurrentValue].title}</h3>
-            <p>{EXAMPLES[isCurrentValue].description}</p>
+            <h3>{EXAMPLES[selectedButton].title}</h3>
+            <p>{EXAMPLES[selectedButton].description}</p>
             <pre>
               <code>
-                {EXAMPLES[isCurrentValue].code}
+                {EXAMPLES[selectedButton].code}
               </code>
             </pre>
           </li>
