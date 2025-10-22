@@ -11,8 +11,8 @@ function Example() {
 
   return (
     <div>
-      <section title="example" id="Example">
-        <ul>
+      <section title="Example" id="examples">
+        <menu>
           <TabButton
             isSelected={isCurrentValue === "components"}
             onClick={() => handleClick("components")}
@@ -29,11 +29,11 @@ function Example() {
             isSelected={isCurrentValue === "jsx"}
             onClick={() => handleClick("jsx")}
           >JSX</TabButton>
-        </ul>
+        </menu>
         {!isCurrentValue && <p>Please Select A Button</p>}
         {isCurrentValue && 
-        <section id='examples'>
-          <ul>
+        <section id='tab-content'>
+          <div>
             <h3>{EXAMPLES[isCurrentValue].title}</h3>
             <p>{EXAMPLES[isCurrentValue].description}</p>
             <pre>
@@ -41,7 +41,7 @@ function Example() {
                 {EXAMPLES[isCurrentValue].code}
               </code>
             </pre>
-          </ul>
+          </div>
           </section>
         }
       </section>
